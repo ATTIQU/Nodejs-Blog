@@ -22,9 +22,10 @@
     "faker": "^4.1.0",
     "method-override": "^2.3.10",
     "moment": "^2.20.1",
-    "mongoose": "^5.0.14",
+    "mongoose": "^7.8.7",
     "mongoose-url-slugs": "^1.0.2",
     "passport": "^0.4.0",
-    "passport-local": "^1.0.0"
+    "passport-local": "^1.0.0",
+    "slugify": "^1.6.6"
   }
 }

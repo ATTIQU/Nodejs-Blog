@@ -97,7 +97,7 @@ router.post('/create', (req, res)=>{
     } else {
 
 
-     let filename = 'BMW-Z4.jpg';
+     let filename = 'BM-Z4.jpg';
 
 
      if(!isEmpty(req.files)){

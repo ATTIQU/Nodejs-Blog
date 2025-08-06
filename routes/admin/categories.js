@@ -28,24 +28,21 @@ router.get('/', (req, res)=>{
 });
 
 
-router.post('/create', (req, res)=>{
-
+router.post('/create', async (req, res) => {
+  try {
     const newCategory = new Category({
-
-        name: req.body.name
-
+      name: req.body.name
     });
 
+    await newCategory.save();
 
-
-
-    newCategory.save(savedCategory=>{
-
-        res.redirect('/admin/categories');
-
-    });
-
+    res.redirect('/admin/categories');
+  } catch (err) {
+    console.error(err);
+    res.status(500).send('Failed to create category');
+  }
 });
+
 
 
 
